@@ -1,0 +1,122 @@
+
+:root{
+  --accent:#e91e63;
+  --muted:#666;
+  --glass-bg: rgba(255,255,255,0.8);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, "Segoe UI", Roboto, sans-serif;
+  color:#222;
+  line-height:1.4;
+  background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.6)), url("i.jpg") center/cover fixed no-repeat;
+  -webkit-font-smoothing:antialiased;
+  scroll-behavior:smooth;
+  padding-top:78px; 
+}
+
+
+.site-header{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 22px;
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(8px);
+  border-bottom:1px solid rgba(0,0,0,0.06);
+  z-index:1000;
+}
+.header-left{display:flex;align-items:center;gap:12px}
+.logo-img{width:48px;height:48px;border-radius:8px;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,0.12)}
+.brand{font-weight:700;color:var(--accent);font-size:1.15rem}
+.main-nav{display:flex;gap:14px;align-items:center}
+.main-nav a{color:#333;text-decoration:none;font-weight:600;padding:8px 6px;border-radius:8px}
+.main-nav a:hover{background:rgba(233,30,99,0.08)}
+.header-right{display:flex;gap:12px;align-items:center}
+.phone{font-weight:600;color:#222}
+.btn{display:inline-block;padding:8px 14px;border-radius:20px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+.btn.ghost{background:transparent;border:2px solid rgba(0,0,0,0.08);color:#222}
+.order-btn{background:#2b9f6f}
+
+
+.hero{padding:60px 20px 40px;display:flex;align-items:center;justify-content:center;min-height:360px}
+.hero-inner{max-width:1200px;width:100%;display:flex;gap:30px;align-items:center;justify-content:space-between}
+.desc-box{background:rgba(255,255,255,0.9);padding:22px;border-radius:14px;max-width:620px;box-shadow:0 8px 30px rgba(0,0,0,0.1)}
+.desc-box h1{margin:0 0 8px;font-size:2rem;color:var(--accent)}
+.lead{margin:0 0 14px;color:var(--muted)}
+.video-box{width:420px;height:240px;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,0.12)}
+.video-box iframe{width:100%;height:100%;border:0}
+
+.catalog-section{padding:36px 20px;background:rgba(255,255,255,0.9);margin:20px auto;border-radius:14px;max-width:1200px}
+.catalog-header{max-width:900px;margin:0 auto 18px;text-align:center}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+
+
+.card{background:#fff;border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(0,0,0,0.08);display:flex;flex-direction:column;gap:8px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.card h3{margin:6px 0 2px}
+.card p{margin:0;color:var(--muted);font-size:0.95rem}
+.card-actions{display:flex;gap:8px;align-items:center;margin-top:auto}
+.btn-small{padding:6px 10px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;display:inline-block}
+.btn-buy{cursor:pointer;user-select:none}
+
+
+.hidden-checkboxes{display:none}
+
+
+.cart-area{
+  position:fixed;
+  right:18px;
+  top:92px;
+  width:300px;
+  max-height:65vh;
+  overflow:auto;
+  background:rgba(255,255,255,0.95);
+  border-radius:12px;
+  padding:14px;
+  box-shadow:0 12px 36px rgba(0,0,0,0.12);
+  border-left:4px solid var(--accent);
+  z-index:900;
+}
+.cart-area h3{margin:0 0 6px}
+.cart-list{list-style:none;padding:0;margin:0 0 10px;display:flex;flex-direction:column;gap:8px}
+.cart-item{display:none;padding:8px 10px;border-radius:8px;background:#fff;border:1px solid rgba(0,0,0,0.04);position:relative}
+.cart-item .remove{float:right;cursor:pointer;color:var(--muted);font-weight:700;display:inline-block}
+
+
+#buy-rose:checked ~ .cart-area .item-rose {display:block}
+#buy-tulip:checked ~ .cart-area .item-tulip {display:block}
+#buy-lily:checked ~ .cart-area .item-lily {display:block}
+#buy-chrys:checked ~ .cart-area .item-chrys {display:block}
+#buy-orchid:checked ~ .cart-area .item-orchid {display:block}
+#buy-sunflower:checked ~ .cart-area .item-sunflower {display:block}
+#buy-daisy:checked ~ .cart-area .item-daisy {display:block}
+#buy-peony:checked ~ .cart-area .item-peony {display:block}
+#buy-carnation:checked ~ .cart-area .item-carnation {display:block}
+#buy-hydrangea:checked ~ .cart-area .item-hydrangea {display:block}
+
+
+.cart-area .hint{font-size:0.9rem;color:var(--muted);margin:6px 0}
+
+
+.info-section{max-width:1000px;margin:28px auto;padding:18px;background:rgba(255,255,255,0.88);border-radius:12px}
+.advantages{display:flex;gap:18px;max-width:1000px;margin:18px auto;padding:18px;justify-content:space-between;align-items:stretch}
+.adv{flex:1;background:#fff;padding:18px;border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,0.06);text-align:center}
+
+
+.site-footer{padding:18px;text-align:center;color:#fff;background:linear-gradient(90deg,var(--accent),#c2185b)}
+
+
+@media (max-width:900px){
+  .hero-inner{flex-direction:column}
+  .video-box{width:100%;height:220px}
+  .cart-area{position:static;width:auto;max-height:none;margin:18px;border-left:none}
+  .advantages{flex-direction:column}
+  .main-nav{display:none}
+}
